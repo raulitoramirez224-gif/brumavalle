@@ -1,0 +1,16 @@
+{
+  "name": "Caballeros de Brumavalle",
+  "short_name": "Brumavalle",
+  "description": "Beat 'em up cooperativo en pixel art para 1 a 4 jugadores online.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#14122a",
+  "theme_color": "#14122a",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
